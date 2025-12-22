@@ -1,0 +1,19 @@
+.footer{
+    width: 100%;
+    background-color: gray;
+     display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 20px;
+    font-size: 18px;
+}
+.aboutus ul{
+    color: #fff;
+}
+.term {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+ 
+}

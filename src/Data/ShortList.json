@@ -1,0 +1,26 @@
+[{
+    "id":1,
+    "product":"src/images/electronics.jpg",
+    "title":"Electronics"
+},
+{
+    "id":2,
+    "product":"src/images/fashon.jpg",
+    "title":"Fashion"
+},
+{
+    "id":3,
+    "product":"src/images/mobile.jpg",
+    "title":"Mobiles"
+},
+{
+    "id":4,
+    "product":"src/images/beauty.jpg",
+    "title":"Beauty"
+},
+{
+    "id":5,
+    "product":"src/images/home products.jpg",
+    "title":"Home & Kitchen"
+}
+]
